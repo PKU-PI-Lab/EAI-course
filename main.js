@@ -24,7 +24,10 @@ const SESSIONS = [
   { w: "L11", date: "2026-11-24", zh: "推理部署 II · 实践课", en: "Inference & Deployment II · Practice", tag: "实践课 PRACTICE", type: "lecture" },
   { w: "L12", date: "2026-12-01", zh: "推理部署 III · 实践课", en: "Inference & Deployment III · Practice", tag: "实践课 PRACTICE", type: "lecture" },
   { w: "L13", date: "2026-12-08", zh: "推理部署 IV · 实践课", en: "Inference & Deployment IV · Practice", tag: "实践课 PRACTICE", type: "lecture" },
-  { w: "L14", date: "2026-12-15", zh: "Final I · 最终项目汇报", en: "Final I · Project Presentations", tag: "汇报 REVIEW", type: "review" },
+  { w: "L14", date: "2026-12-15", zh: "Final I · 最终项目 Demo 与业界嘉宾点评", en: "Final I · Project Demos & Industry Review", tag: "汇报+点评 REVIEW+PANEL", type: "review", types: ["review", "guest"],
+    agenda: [
+      { t: "业界点评", who: "李文婷 博士 · 智元创新", what: "最终项目 Demo 点评" },
+    ] },
   { w: "L15", date: "2026-12-22", zh: "Final II · 最终答辩与业界专家评审", en: "Final II · Expert Panel & Closing", tag: "汇报+评审 REVIEW+PANEL", type: "review", types: ["review", "guest"] },
 ];
 
