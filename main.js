@@ -19,14 +19,15 @@ const SESSIONS = [
   { w: "L9", date: "2026-11-10", zh: "模型训练 III · 实践课", en: "Model Training III · Practice", tag: "实践课 PRACTICE", type: "lecture" },
   { w: "L10", date: "2026-11-17", zh: "推理部署 I · 理论课+业界嘉宾分享", en: "Inference & Deployment I · Theory + Guest Talk", tag: "理论课+嘉宾 THEORY+GUEST", type: "lecture", types: ["lecture", "guest"], place: "三教 501",
     agenda: [
-      { t: "嘉宾分享", who: "桐伦 博士 · 摩尔线程", what: "VLA 真机落地，从 20% 到 100%" },
+      { t: "嘉宾分享", who: "桐伦 · 摩尔线程", what: "VLA 真机落地，从 20% 到 100%" },
     ] },
   { w: "L11", date: "2026-11-24", zh: "推理部署 II · 实践课", en: "Inference & Deployment II · Practice", tag: "实践课 PRACTICE", type: "lecture" },
   { w: "L12", date: "2026-12-01", zh: "推理部署 III · 实践课", en: "Inference & Deployment III · Practice", tag: "实践课 PRACTICE", type: "lecture" },
   { w: "L13", date: "2026-12-08", zh: "推理部署 IV · 实践课", en: "Inference & Deployment IV · Practice", tag: "实践课 PRACTICE", type: "lecture" },
   { w: "L14", date: "2026-12-15", zh: "Final I · 最终项目 Demo 与业界嘉宾点评", en: "Final I · Project Demos & Industry Review", tag: "汇报+点评 REVIEW+PANEL", type: "review", types: ["review", "guest"],
     agenda: [
-      { t: "业界点评", who: "李文婷 博士 · 智元创新", what: "最终项目 Demo 点评" },
+      { t: "业界点评", who: "李文婷", what: "智元创新 · 最终项目 Demo 点评" },
+      { t: "业界点评", who: "张乐乐", what: "自变量机器人 · 最终项目 Demo 点评" },
     ] },
   { w: "L15", date: "2026-12-22", zh: "Final II · 最终答辩与业界专家评审", en: "Final II · Expert Panel & Closing", tag: "汇报+评审 REVIEW+PANEL", type: "review", types: ["review", "guest"] },
 ];
